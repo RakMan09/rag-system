@@ -7,12 +7,12 @@ from data_models import Chunk
 def render_page_header():
     """Render page header."""
     st.set_page_config(
-        page_title="Research Assistant",
+        page_title="Academic Research Copilot",
         page_icon="🔍",
         layout="wide"
     )
-    st.title("🔍 Intelligent Research Assistant")
-    st.markdown("_Fast, accurate answers from your documents_")
+    st.title("📚 Academic Research Copilot")
+    st.markdown("_Grounded answers with paper citations_")
 
 def render_sidebar_settings() -> Dict:
     """Render sidebar settings and return values."""

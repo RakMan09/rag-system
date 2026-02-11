@@ -1,0 +1,62 @@
+[
+  {
+    "id": "q1",
+    "question": "What does retrieval-augmented generation do?",
+    "expected_sources": ["rag"],
+    "notes": "Checks retrieval from sample corpus"
+  },
+  {
+    "id": "q2",
+    "question": "What are ARIMA(p,d,q) parameters?",
+    "expected_sources": ["arima"],
+    "notes": "Checks ARIMA definition retrieval"
+  },
+  {
+    "id": "q3",
+    "question": "List key concepts in time series analysis.",
+    "expected_sources": ["timeseries"],
+    "notes": "Checks time series source recall"
+  },
+  {
+    "id": "q4",
+    "question": "What is sentence-level embedding used for?",
+    "expected_sources": ["embeddings"],
+    "notes": "Checks embedding tutorial retrieval"
+  },
+  {
+    "id": "q5",
+    "question": "How does RAG reduce hallucinations?",
+    "expected_sources": ["rag"],
+    "notes": "Grounding claim retrieval"
+  },
+  {
+    "id": "q6",
+    "question": "What methods are used in time series forecasting?",
+    "expected_sources": ["timeseries"],
+    "notes": "Forecasting methods"
+  },
+  {
+    "id": "q7",
+    "question": "Which vector databases are mentioned for similarity search?",
+    "expected_sources": ["rag"],
+    "notes": "Specific fact retrieval"
+  },
+  {
+    "id": "q8",
+    "question": "What does differencing mean in ARIMA?",
+    "expected_sources": ["arima"],
+    "notes": "ARIMA detail"
+  },
+  {
+    "id": "q9",
+    "question": "Name types of embeddings listed in the docs.",
+    "expected_sources": ["embeddings"],
+    "notes": "Embedding types"
+  },
+  {
+    "id": "q10",
+    "question": "What is the role of augmentation in RAG?",
+    "expected_sources": ["rag"],
+    "notes": "RAG pipeline stage"
+  }
+]

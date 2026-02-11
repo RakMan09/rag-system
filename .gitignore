@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# Local runtime artifacts
+models/
+data/collections/
+data/arxiv_cache.json
+
+# OS files
+.DS_Store

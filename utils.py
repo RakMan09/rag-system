@@ -38,7 +38,7 @@ def split_into_sentences(text: str) -> List[str]:
 def embed_texts(model, texts: List[str], batch_size: int = 16) -> np.ndarray:
     """Generate embeddings for texts."""
     if model is None:
-        return np.random.randn(len(texts), 384).astype(np.float32)
+        raise RuntimeError("Embedding model is unavailable. Install sentence-transformers and load the model before indexing or querying.")
     
     embeddings = model.encode(
         texts,
